@@ -1,7 +1,7 @@
-# The Source Code for MARIA (Submitted to SIGMOD 2025 Round 4)
+# The Source Code for QNAG (Submitted to SIGMOD 2026 Round 4)
 -----------------------------------------------------------------------------------------------------------------
 ## Introduction
-This is a source code for the algorithm described in the paper **MARIA: Towards Efficient Approximate Maximum Inner Product Search on Large-Scale Vector Datasets**. We call it as **maria** project.
+This is a source code for the algorithm described in the paper **Norm-Aware Proximity Graph Structure and Locality-Sensitive Quantization for Large-Scale Inner Produce Search**. We call it as **maria** project.
 **maria** project is written by **C++17** and can be complied by **g++9.5.0** in **Linux** and **MSVC** in **Windows**. It adopt `openMP` for parallelism.
 
 ### Usage
