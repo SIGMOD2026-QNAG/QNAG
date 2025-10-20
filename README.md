@@ -1,22 +1,22 @@
 # The Source Code for QNAG (Submitted to SIGMOD 2026 Round 4)
 -----------------------------------------------------------------------------------------------------------------
 ## Introduction
-This is a source code for the algorithm described in the paper **Norm-Aware Proximity Graph Structure and Locality-Sensitive Quantization for Large-Scale Inner Produce Search**. We call it as **maria** project.
-**maria** project is written by **C++17** and can be complied by **g++9.5.0** in **Linux** and **MSVC** in **Windows**. It adopt `openMP` for parallelism.
+This is a source code for the algorithm described in the paper **Norm-Aware Proximity Graph Structure and Locality-Sensitive Quantization for Large-Scale Inner Produce Search**. We call it as **qnag** project.
+**qnag** project is written by **C++17** and can be complied by **g++9.5.0** in **Linux** and **MSVC** in **Windows**. It adopt `openMP` for parallelism.
 
 ### Usage
 #### Windows
-We can use **Visual Studio 2019 or higher** to build the project with importing he files `./test/maria.cpp`.
+We can use **Visual Studio 2019 or higher** to build the project with importing he files `./test/qnag.cpp`.
 
 #### Linux
 ```bash
 make
-./maria toy
+./qnag toy
 ```
 
 ### Dataset Format
 
-In our project, the format of the input file (such as `audio.data_new`, which is in `float` data type) is the same as that in [LSHBOX](https://github.com/RSIA-LIESMARS-WHU/LSHBOX). It is a binary file, which is organized as the following format:
+In our project, the format of the input file (such as `toy.data_new`, which is in `float` data type) is the same as that in [LSHBOX](https://github.com/RSIA-LIESMARS-WHU/LSHBOX). It is a binary file, which is organized as the following format:
 
 >{Bytes of the data type (int)} {The size of the vectors (int)} {The dimension of the vectors (int)} {All of the binary vector, arranged in turn (float)}
 
